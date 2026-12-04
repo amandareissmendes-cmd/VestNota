@@ -1,1 +1,178 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VestNota</title><link rel="stylesheet" href="style.css"></head><body><a class="skip" href="#principal">Ir ao conteúdo</a><header><strong>VestNota</strong><nav aria-label="Navegação"><a href="#calculadora">Calculadora</a><a href="#universidades">Universidades</a><a href="#contato">Contato</a><a href="login.html">Login</a></nav><div><button id="tema">Alternar tema</button><button id="mais" aria-label="Aumentar fonte">A+</button><button id="menos" aria-label="Diminuir fonte">A−</button></div></header><main id="principal"><section class="hero"><div><p>PLANEJE SEU FUTURO</p><h1>Sua nota, novas possibilidades.</h1><p>Simule sua média e organize seus estudos para o vestibular.</p><a class="btn" href="#calculadora">Calcular agora</a></div><div><img id="slide" src="estudo.svg" alt="Ilustração de livros e estudos"><p id="legenda" aria-live="polite">Organize seus estudos</p><button id="anterior">Anterior</button> <button id="proximo">Próximo</button></div></section><section id="calculadora"><h2>Calculadora ENEM</h2><p>Informe notas de 0 a 1000 e pesos de acordo com o edital. Para média simples, use peso 1 em todas as áreas.</p><form id="calc"><div class="campos" id="campos"></div><button type="submit">Calcular média</button> <button type="reset">Limpar</button><p id="resultado" role="status"></p></form></section><section id="universidades"><h2>Explore universidades</h2><label for="busca">Pesquisar instituição</label><input id="busca" type="search" placeholder="Ex.: UnB"><div class="cards" id="lista"><article><h3>UnB</h3><p>Universidade de Brasília</p><a href="https://www.unb.br/">Site institucional</a></article><article><h3>UFTM</h3><p>Universidade Federal do Triângulo Mineiro</p><a href="https://www.uftm.edu.br/">Site institucional</a></article><article><h3>USP</h3><p>Universidade de São Paulo</p><a href="https://www.usp.br/">Site institucional</a></article></div><p id="buscaStatus" role="status"></p></section><section><h2>Entenda sua nota</h2><div class="cards"><article><h3>Média simples</h3><p>Some as notas e divida pela quantidade de áreas.</p></article><article><h3>Média ponderada</h3><p>Multiplique cada nota pelo peso, some os resultados e divida pela soma dos pesos.</p></article><article><h3>Nota de corte</h3><p>Varia conforme curso, modalidade e edição. A simulação não garante aprovação.</p></article></div></section><section id="contato"><h2>Contato</h2><form id="contatoForm"><label for="nome">Nome</label><input id="nome" required><label for="email">E-mail</label><input id="email" type="email" required><label for="msg">Mensagem</label><textarea id="msg" required></textarea><button>Simular envio</button><p id="retorno" role="status"></p></form></section></main><footer>VestNota • Projeto acadêmico • Simulações não oficiais</footer><script src="script.js"></script></body></html>
+
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>VestNota</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <a class="skip" href="#principal">Ir ao conteúdo</a>
+
+    <header>
+        <strong>VestNota</strong>
+
+        <nav aria-label="Navegação">
+            <a href="#calculadora">Calculadora</a>
+            <a href="#universidades">Universidades</a>
+            <a href="#contato">Contato</a>
+            <a href="login.html">Login</a>
+        </nav>
+
+        <div>
+            <button id="tema">Alternar tema</button>
+            <button id="mais" aria-label="Aumentar fonte">A+</button>
+            <button id="menos" aria-label="Diminuir fonte">A−</button>
+        </div>
+    </header>
+
+    <main id="principal">
+
+        <!-- Página inicial e carrossel -->
+
+        <section class="hero">
+            <div>
+                <p>PLANEJE SEU FUTURO</p>
+
+                <h1>Sua nota, novas possibilidades.</h1>
+
+                <p>Simule sua média e organize seus estudos para o vestibular.</p>
+
+                <a class="btn" href="#calculadora">Calcular agora</a>
+            </div>
+
+            <div>
+                <img id="slide" src="estudo.svg" alt="Ilustração de livros e estudos">
+
+                <p id="legenda" aria-live="polite">Organize seus estudos</p>
+
+                <button id="anterior">Anterior</button>
+                <button id="proximo">Próximo</button>
+            </div>
+        </section>
+
+        <!-- Calculadora de notas -->
+
+        <section id="calculadora">
+            <h2>Calculadora ENEM</h2>
+
+            <p>
+                Informe notas de 0 a 1000 e pesos de acordo com o edital.
+                Para média simples, use peso 1 em todas as áreas.
+            </p>
+
+            <form id="calc">
+                <div class="campos" id="campos"></div>
+
+                <button type="submit">Calcular média</button>
+                <button type="reset">Limpar</button>
+
+                <p id="resultado" role="status"></p>
+            </form>
+        </section>
+
+        <!-- Pesquisa de universidades -->
+
+        <section id="universidades">
+            <h2>Explore universidades</h2>
+
+            <label for="busca">Pesquisar instituição</label>
+
+            <input id="busca" type="search" placeholder="Ex.: UnB">
+
+            <div class="cards" id="lista">
+
+                <article>
+                    <h3>UnB</h3>
+                    <p>Universidade de Brasília</p>
+                    <a href="https://www.unb.br/">Site institucional</a>
+                </article>
+
+                <article>
+                    <h3>UFTM</h3>
+                    <p>Universidade Federal do Triângulo Mineiro</p>
+                    <a href="https://www.uftm.edu.br/">Site institucional</a>
+                </article>
+
+                <article>
+                    <h3>USP</h3>
+                    <p>Universidade de São Paulo</p>
+                    <a href="https://www.usp.br/">Site institucional</a>
+                </article>
+
+            </div>
+
+            <p id="buscaStatus" role="status"></p>
+        </section>
+
+        <!-- Cartões explicativos -->
+
+        <section>
+            <h2>Entenda sua nota</h2>
+
+            <div class="cards">
+
+                <article>
+                    <h3>Média simples</h3>
+                    <p>Some as notas e divida pela quantidade de áreas.</p>
+                </article>
+
+                <article>
+                    <h3>Média ponderada</h3>
+                    <p>
+                        Multiplique cada nota pelo peso, some os resultados
+                        e divida pela soma dos pesos.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Nota de corte</h3>
+                    <p>
+                        Varia conforme curso, modalidade e edição.
+                        A simulação não garante aprovação.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Formulário de contato -->
+
+        <section id="contato">
+            <h2>Contato</h2>
+
+            <form id="contatoForm">
+
+                <label for="nome">Nome</label>
+                <input id="nome" required>
+
+                <label for="email">E-mail</label>
+                <input id="email" type="email" required>
+
+                <label for="msg">Mensagem</label>
+                <textarea id="msg" required></textarea>
+
+                <button>Simular envio</button>
+
+                <p id="retorno" role="status"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+
+    <footer>
+        VestNota • Projeto acadêmico • Simulações não oficiais
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
